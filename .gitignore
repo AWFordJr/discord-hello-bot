@@ -1,0 +1,4 @@
+# Never commit your bot token.
+.env
+__pycache__/
+*.pyc
